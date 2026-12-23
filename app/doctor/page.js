@@ -1,7 +1,7 @@
 import { IconEye, IconCheck, IconHeart, IconFamily } from '@/components/BrandIcons'
 
 const TEAM = [
-  { name: 'Natalie Gonzales',   role: 'Ophthalmic Tech',  photo: '/images/team-natalie.jpg' },
+  { name: 'Anali Lucero',       role: 'Ophthalmic Tech / Optician', photo: '/images/team-anali.jpg' },
   { name: 'Catarina Tum',       role: 'Optician',         photo: '/images/team-catarina.jpg' },
 ]
 
@@ -139,7 +139,7 @@ export default function DoctorPage() {
           >
             <img
               src="/images/team-group.jpg"
-              alt="The First Colony Vision team: Catarina, Dr. Virani, Jonathan and Natalie"
+              alt="The First Colony Vision team: Catarina, Dr. Virani and Jonathan"
               className="w-full aspect-[3/2] sm:aspect-[16/9] object-cover object-top"
             />
           </div>
